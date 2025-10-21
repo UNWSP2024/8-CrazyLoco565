@@ -1,0 +1,14 @@
+BEGIN
+    CREATE an empty dictionary to store courses
+    WHILE user wants to add a course
+        PROMPT for course ID
+        PROMPT for course name
+        STORE course ID and name as key-value pair in dictionary
+    ENDWHILE
+    PROMPT for subject code
+    FOR each course ID in dictionary
+        IF course ID starts with subject code
+            DISPLAY course ID and course name
+        ENDIF
+    ENDFOR
+END
